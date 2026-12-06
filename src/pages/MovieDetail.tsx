@@ -1,0 +1,7 @@
+import { useParams } from 'react-router'
+
+export default function MovieDetail() {
+  const { id } = useParams()
+
+  return <h1>Movie ID: {id}</h1>
+}
